@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Landmarks of Xi'an | Deep Dive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .landmark-section {
+            display: flex;
+            flex-direction: column;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+        .landmark-item {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            text-align: left;
+        }
+        .landmark-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        .landmark-content {
+            flex: 1;
+        }
+        .landmark-visual {
+            flex: 1;
+            height: 350px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .landmark-visual::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.3);
+            z-index: 1;
+        }
+        .landmark-visual span {
+            position: relative;
+            z-index: 2;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .qin-army { background-image: url('images/1.png'); }
+        .city-wall { background-image: url('images/2.jpg'); }
+        .pagoda { background-image: url('images/3.jpg'); }
+        @media (max-width: 768px) {
+            .landmark-item, .landmark-item:nth-child(even) {
+                flex-direction: column;
+            }
+            .landmark-visual {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">XI'AN • 历史地标</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="landmarks.html">Landmarks</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Intro -->
+        <section style="background-color: var(--primary-red); color: white; padding: 3rem 0; text-align: center;">
+            <div class="container">
+                <h1>Legacy of the Empires</h1>
+                <p>Exploring the monumental achievements of ancient Chinese engineering and art.</p>
+            </div>
+        </section>
+
+        <!-- Deep Content List -->
+        <section class="section-padding">
+            <div class="container landmark-section">
+                
+                <!-- Landmark 1 -->
+                <div class="landmark-item">
+                    <div class="landmark-visual qin-army"><span>The Terracotta Army</span></div>
+                    <div class="landmark-content">
+                        <h2 style="color: var(--primary-red);">The Terracotta Army</h2>
+                        <h3 style="font-size: 1rem; color: var(--gold); margin-bottom: 1rem;">The Eighth Wonder of the World</h3>
+                        <p>Discovered in 1974, this vast underground army was created to protect Emperor Qin Shi Huang in the afterlife. Each of the thousands of life-sized soldiers features unique facial expressions and detailed armor.</p>
+                        <ul style="margin-top: 1rem; color: var(--dark-red); padding-left: 1.2rem;">
+                            <li>Over 8,000 soldiers</li>
+                            <li>130 chariots with 520 horses</li>
+                            <li>A UNESCO World Heritage site</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Landmark 2 -->
+                <div class="landmark-item">
+                    <div class="landmark-visual city-wall"><span>Ancient City Wall</span></div>
+                    <div class="landmark-content">
+                        <h2 style="color: var(--primary-red);">The Ancient City Wall</h2>
+                        <h3 style="font-size: 1rem; color: var(--gold); margin-bottom: 1rem;">Defending the Dragon Throne</h3>
+                        <p>Xi'an's City Wall is one of the oldest, largest, and best-preserved Chinese city walls. It was built during the Ming Dynasty and encircles the old city center, offering a perfect path for cycling with a panoramic view of the city.</p>
+                        <p style="margin-top: 1rem;">Total length: 13.7 kilometers. It features four main gates and multiple watchtowers, reflecting the peak of ancient military architecture.</p>
+                    </div>
+                </div>
+
+                <!-- Landmark 3 -->
+                <div class="landmark-item">
+                    <div class="landmark-visual pagoda"><span>Giant Wild Goose Pagoda</span></div>
+                    <div class="landmark-content">
+                        <h2 style="color: var(--primary-red);">Giant Wild Goose Pagoda</h2>
+                        <h3 style="font-size: 1rem; color: var(--gold); margin-bottom: 1rem;">A Beacon of the Tang Dynasty</h3>
+                        <p>Originally built in 652 during the Tang Dynasty, this pagoda stands as a symbol of Buddhist heritage in China. It was constructed to house Buddhist sutras brought back from India by the famous monk Xuanzang.</p>
+                        <p style="margin-top: 1rem;">Today, it is surrounded by a massive cultural plaza featuring the largest musical fountain show in Asia.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Back to Home -->
+        <section style="text-align: center; padding: 4rem 0; background-color: var(--ivory);">
+            <div class="container">
+                <h2>Ready to start your journey?</h2>
+                <a href="index.html" class="btn">Return to Homepage</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Exploring Xi'an. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
